@@ -20,8 +20,8 @@ os.makedirs(BACKUP_DIR, exist_ok=True)
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 
 # เปลี่ยนค่าผ่าน Environment Variables ก่อนนำขึ้นออนไลน์
-ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "admin")
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "ChangeThisPassword123!")
+ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "1482ice")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "1842111482")
 SECRET_KEY = os.environ.get("SECRET_KEY", "CHANGE-ME-" + secrets.token_hex(24))
 MAX_CONTENT_LENGTH = 5 * 1024 * 1024
 ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "gif", "webp"}
