@@ -219,7 +219,7 @@ def buy(product_id):
     <div class="panel"><h2>🛒 สั่งซื้อ: {{p.name}}</h2><p>ราคา <b>{{"%.2f"|format(p.price)}} บาท</b> · คงเหลือ {{p.stock}}</p>
     <form method="post"><label>ชื่อ Roblox</label><input name="roblox_name" required maxlength="80" placeholder="กรอกชื่อ Robloxและรหัสผ่าน roblox และอายุลูกค้า ">
     <label>ลิงก์ซอง TrueMoney</label><input name="gift_link" required placeholder="https://..." type="url">
-    <p class="muted">รับเฉพาะลิงก์ซอง TrueMoney เท่านั้น ไม่รับธนาคารและพร้อมเพย์ ระบบตรวจรูปแบบ URL เบื้องต้น ส่วนยอดเงินจริงต้องให้ Admin ตรวจสอบก่อนอนุมัติก็เข้า roblox กับรหัสให้รอประมาณ 5-7 วันหลังจาก 7 วันไปให้ลูกค้าทำการเปลี่ยนรหัสทันทีถือว่าเราแจ้งแล้วหากลูกค้าอยู่ในกลุ่ม roblox ของเราจะโอนผ่านทางกลุ่ม roblox โดยระยะเวลาที่อยู่ที่ 3-4 วัน แต่หากร้านลูกค้าอายุ 18 ปีก็จะทำการโอนให้ภายในวันนั้นหรืออาจจะ 1-2 วันตามลำดับความสะดวกของ admin</p>
+    <p class="muted">รับเฉพาะลิงก์ซอง TrueMoney เท่านั้น ไม่รับธนาคารและพร้อมเพย์ ระบบตรวจรูปแบบ URL เบื้องต้น ส่วนยอดเงินจริงต้องให้ Admin ตรวจสอบก่อนอนุมัติก็เข้า roblox ถ้าลูกค้าอยู่ในกลุ่ม roblox ของเราจะโอนผ่านทางกลุ่ม roblox โดยระยะเวลาที่อยู่ที่ 3-4 วันโดยลิงค์จะอยู่หน้าเว็บ แต่หากร้านลูกค้าอายุ 18 ปีก็จะทำการโอนให้ภายในวันนั้นหรืออาจจะ 1-2 วันตามลำดับความสะดวกของ admin</p>
     <button {% if p.stock<=0 %}disabled{% endif %}>ส่งคำขอสั่งซื้อ</button> <a class="btn secondary" href="{{url_for('index')}}">ยกเลิก</a></form></div>
     """
     return page(body,p=p)
